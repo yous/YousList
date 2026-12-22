@@ -4,13 +4,14 @@
 
 Block filter for advertisements, mainly on Korean sites. This works with
 [Adblock Plus][], [uBlock Origin][], [1Blocker][] (prior to v6), [AdAway][],
-and [AdGuard][].
+[AdGuard][], and [wBlock][].
 
 [Adblock Plus]: https://adblockplus.org/
 [uBlock Origin]: https://github.com/gorhill/uBlock
 [1Blocker]: https://1blocker.com/
 [AdAway]: https://adaway.org/
 [AdGuard]: https://adguard.com/
+[wBlock]: https://skula.me/project/wblock/
 
 ## Usage
 
@@ -50,6 +51,10 @@ The following is the DNS filter:
 ```
 https://cdn.jsdelivr.net/gh/adguardteam/HostlistsRegistry@main/assets/filter_15.txt
 ```
+
+### wBlock ([Subscribe](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fgithub.com%2Fyous%2FYousList%2Fraw%2Fmaster%2Fyouslist.txt&title=YousList))
+
+Add the above URL as a filter list.
 
 ## Testing
 
