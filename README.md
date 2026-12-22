@@ -3,7 +3,8 @@
 [![CI](https://github.com/yous/YousList/actions/workflows/ci.yml/badge.svg)](https://github.com/yous/YousList/actions/workflows/ci.yml)
 
 Block filter for advertisements, mainly on Korean sites. This works with
-[Adblock Plus][], [uBlock Origin][], [1Blocker][], [AdAway][], and [AdGuard][].
+[Adblock Plus][], [uBlock Origin][], [1Blocker][] (prior to v6), [AdAway][],
+and [AdGuard][].
 
 [Adblock Plus]: https://adblockplus.org/
 [uBlock Origin]: https://github.com/gorhill/uBlock
@@ -25,7 +26,7 @@ Install the browser plugin of Adblock Plus and add a subscription as 'YousList' 
 
 Install the browser plugin of uBlock Origin and enable 'KOR: YousList' by checking it.
 
-### 1Blocker
+### 1Blocker (prior to v6)
 
 Go to [the latest release page](https://github.com/yous/YousList/releases/latest)
 and click the "Download Rules.1blockpkg" link. Select 1Blocker from the "Open
